@@ -30,16 +30,17 @@ public class Responder
      * 
      * @return  A string that should be displayed as the response
      */
-    public String generateResponse()
+    public String generateResponse(HashMap<String> word)
     {
-        // Pick a random number for the index in the default response 
-        // list. The number will be between 0 (inclusive) and the size
-        // of the list (exclusive).
-        int index = randomGenerator.nextInt(responses.size());
-        return responses.get(index);
+        String answer = reponses.get(word);
+        
+        for (String
     }
 
-    /**
+    public string pickDefaultResponse(){
+        return "mt default rep";
+    }
+        /**
      * Build up a list of default responses from which we can pick one
      * if we don't know what else to say.
      */

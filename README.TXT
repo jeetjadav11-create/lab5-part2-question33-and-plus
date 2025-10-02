@@ -18,3 +18,18 @@ To start this program, create a SupportSystem object and execute the "start"
 method.
 
 Then start describing your problem by typing in the terminal window.
+
+
+33)
+
+
+34)they both store collections , an arraylist is like a worse version of a hashmap its uses numers like 1-2-3 and hashmap can use anything. another differnce is arraylist allows to  duplicate and preserve the order ,hashmap dosent
+
+35) array list kepps duplicate and the order but hashmap dosent
+
+ 36) its becomes specific, idk 
+ 
+ 37)
+
+
+

@@ -37,9 +37,9 @@ public class SupportSystem
         printWelcome();
 
         while(!finished) {
-            String input = reader.getInput().trim().toLowerCase();
+            HashMap<String> inputSet = reader.getInputViaScanner();
 
-            if(input.startsWith("bye")) {
+            if(input.contains("bye")) {
                 finished = true;
             }
             else {
